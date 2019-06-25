@@ -1,7 +1,5 @@
 Welcome to the hexapawn-ai wiki!
 
-hexapawn-ai
-
 Hexapawn(https://en.wikipedia.org/wiki/Hexapawn) Artificial Intelligence Bot written in Python.
 Info
 
@@ -16,6 +14,6 @@ Requirements for playing
 
 
 # If you want to play, you need
-*Python3 (https://www.python.org/downloads/release/python-373/ is the latest version at the time of writing)
-*A computer
-*A chess board(only 9 squares used) or a DIY solution
+* Python3 (https://www.python.org/downloads/release/python-373/ is the latest version at the time of writing)
+* A computer
+* A chess board(only 9 squares used) or a DIY solution
