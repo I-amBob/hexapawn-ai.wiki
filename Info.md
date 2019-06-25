@@ -14,6 +14,8 @@ Data
 Some collected data from actual playing with the computer can be found in DATA.txt. It is actual copy/paste from terminal input and output.
 Requirements for playing
 
-    Python3 (https://www.python.org/downloads/release/python-373/ is the latest version at the time of writing)
-    A computer
-    A chess board(only 9 squares used) or a DIY solution
+
+# If you want to play, you need
+*Python3 (https://www.python.org/downloads/release/python-373/ is the latest version at the time of writing)
+*A computer
+*A chess board(only 9 squares used) or a DIY solution
